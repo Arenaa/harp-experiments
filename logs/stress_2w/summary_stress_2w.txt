@@ -1,0 +1,37 @@
+GEANT 2-week model stress summary
+checkpoint: /cs-data-01/mk2524/harp_project/checkpoints/HARP_geant_2w.pkl
+test window: 1176-1344
+
+scale_1.5 (scale15_2w): status=ok
+  n: 168
+  average: 1.0114519993196098
+  median: 1.0015288160749514
+  p95: 1.064266241870476
+  worst: 1.100117332151671
+
+scale_2.0 (scale20_2w): status=ok
+  n: 168
+  average: 1.0659422893772845
+  median: 1.0213286345112733
+  p95: 1.2738851428033664
+  worst: 1.3649134155674048
+
+hotspot (top5pct_x10): status=ok
+  n: 168
+  average: 1.664211628842172
+  median: 1.687846016762808
+  p95: 1.8267494597041134
+  worst: 1.9398815987533442
+
+double_link (ok=34/40 skipped=6): status=ok
+  n: 100
+  average: 1.0024605048541848
+  median: 1.0002460464761356
+  worst: 1.240316000589468
+
+node_failure (ok=19/22 skipped=3; hardest_node=19 avg=1.0752475765613039): status=ok
+  n: 100
+  average: 1.007241772030391
+  median: 1.00007514123719
+  worst: 2.2177021200452387
+

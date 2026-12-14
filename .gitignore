@@ -1,0 +1,45 @@
+# Local envs / caches (do not ship)
+conda_pkgs/
+pip_cache/
+downloads/
+tmp/
+backups/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Nested / preserved upstream git metadata
+HARP/.git/
+**/.git/
+
+# Raw Abilene download (rebuild via prepare_abilene/readme.txt)
+HARP/prepare_abilene/AbileneTM-all.tar
+HARP/prepare_abilene/X[0-9]*
+HARP/prepare_abilene/A
+HARP/prepare_abilene/links/
+
+# Working checkpoint copies inside HARP/ (canonical copies live in checkpoints/)
+HARP/HARP_*.pkl
+
+# Many small TM / result files — ship as data/*.tar.gz instead (see scripts/unpack_data.sh)
+HARP/traffic_matrices/abilene/
+HARP/traffic_matrices/geant/
+HARP/results/
+
+# Verbose experiment logs; keep summaries and CSVs
+logs/**/*.log
+logs/**/*.done
+logs/**/*_skipped.txt
+logs/**/nohup*
+logs/**/_diag_tmp*
+!logs/**/summary*
+!logs/**/failure_diagnosis*
+!logs/**/intact_metrics*
+
+# Editor / OS junk
+.DS_Store
+.idea/
+.vscode/
+*.swp

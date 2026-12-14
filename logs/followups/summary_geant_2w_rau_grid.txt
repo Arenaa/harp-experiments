@@ -1,0 +1,48 @@
+GEANT 2-week RAU x rescale grid
+
+Run A  tag=2w_norau  (intact)
+  mean_of_edge_avgs: 1.012321476731071
+  median_of_edge_medians: 1.0140266465131587
+  worst_matrix: 1.0236830528709604
+  n_matrices: 168
+
+Run B  tag=2w_norau  (failure)
+  mean_of_edge_avgs: 115.92038354891145
+  median_of_edge_medians: 55.26786987169111
+  worst_matrix: 767.4066683860874
+  hardest_edge: 30
+  hardest_edge_avg: 751.3087201690712
+  n_edges: 34
+  n_matrices: 168
+
+Run C  tag=2w_norau_rescale  (failure)
+  mean_of_edge_avgs: 1.0270627428434644
+  median_of_edge_medians: 1.0145775284678238
+  worst_matrix: 1.266107551582802
+  hardest_edge: 16
+  hardest_edge_avg: 1.1688000343922562
+  n_edges: 34
+  n_matrices: 168
+
+Run D  tag=2w_rescale  (failure)
+  mean_of_edge_avgs: 1.0008182351355148
+  median_of_edge_medians: 1.0000219721431982
+  worst_matrix: 1.1119637166200094
+  hardest_edge: 16
+  hardest_edge_avg: 1.0155530401582897
+  n_edges: 34
+  n_matrices: 168
+
+Run B failure-diagnosis (demand share on failed link)
+  overall mean of per-edge mean_frac: 0.000950946377955174
+  overall max of per-edge max_frac: 0.01417694051369736
+  highest mean_frac edge=30 mean=0.009365835760380236 max=0.01417694051369736
+  details: /cs-data-01/mk2524/harp_project/logs/followups/failure_diagnosis_geant_2w_norau.csv
+
+Existing cell: Full HARP, 2w, no rescale (tag=2w)
+  mean_of_edge_avgs: 1.0008719521366212
+  median_of_edge_medians: 1.0000317263811387
+  worst_matrix: 1.1057257998181897
+  hardest_edge: 16
+  hardest_edge_avg: 1.0130198459477613
+
